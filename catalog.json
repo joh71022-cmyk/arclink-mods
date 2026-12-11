@@ -5,68 +5,67 @@
       "name": "Gorilla Tag",
       "mods": [
         {
-          "id": "estatic-minecraftnametags",
-          "name": "Minecraft Nametags",
-          "description": "An LCE inspired nametag mod for gorilla tag",
-          "url": "https://thunderstore.io/package/download/Estatic/MinecraftNametags/1.0.2/",
-          "sha256": "ab5f67a70bbc8764c181becd49ef72d003b0c6900a9c4666b7359c53ec724304",
-          "install": "melonloader-mod",
-          "ts": "Estatic-MinecraftNametags"
+          "id": "gorilla-mirror",
+          "name": "Gorilla Mirror",
+          "description": "Place a working mirror anywhere. Only changes what you see.",
+          "url": "https://github.com/skaifrx/GorillaMirror/releases/download/v1.0/GorillaMirror.dll",
+          "sha256": "6114f5c112cb1729d8870d4343a29f9f6ac5c36cffac71ed5570a3bd10f51aa6",
+          "install": "bepinex-plugin",
+          "gh": {
+            "repo": "skaifrx/GorillaMirror",
+            "asset": "GorillaMirror.dll"
+          }
         },
         {
-          "id": "lapis-oldholdables",
-          "name": "Old Holdables",
-          "description": "Returns the oldschool holdable feel with holdables sticking to your hands.",
-          "url": "https://thunderstore.io/package/download/Lapis/OldHoldables/1.0.1/",
-          "sha256": "f06c10b514db70f09d11698c79fed6c9f1c71a610bfed081bf4f4792e9ab3282",
-          "install": "melonloader-mod",
-          "ts": "Lapis-OldHoldables"
+          "id": "gorilla-legs",
+          "name": "Gorilla Legs",
+          "description": "Draws your arms as legs. Cosmetic, only you see it.",
+          "url": "https://github.com/PurpleMoonieee-Real/GorillaLegs/releases/download/v1.0.9again/LegsMod.dll",
+          "sha256": "d40c3f28710754ed050db0df75a523ec347f8644217dd71e43d20b6d891f6dc8",
+          "install": "bepinex-plugin",
+          "gh": {
+            "repo": "PurpleMoonieee-Real/GorillaLegs",
+            "asset": "LegsMod.dll"
+          }
         },
         {
-          "id": "lapis-cosmetictoggler",
-          "name": "Cosmetic Toggler",
-          "description": "allows you to toggle cosmetics from a ui",
-          "url": "https://thunderstore.io/package/download/Lapis/CosmeticToggler/1.0.1/",
-          "sha256": "65c6aa53521761646cf3d1ee65c6bcfb0539d114eb1871f4e15ed998f10b6689",
-          "install": "melonloader-mod",
-          "ts": "Lapis-CosmeticToggler"
+          "id": "better-logger",
+          "name": "Better Logger",
+          "description": "Cleans the console log of spam. Helps when reading errors.",
+          "url": "https://github.com/poopoovr/BetterLogger/releases/download/1.0.0/BetterLogger.dll",
+          "sha256": "2c13c686124dcb101c1e1532b6134a93c776924d3bfab7499c21f50c59450f62",
+          "install": "bepinex-plugin",
+          "gh": {
+            "repo": "poopoovr/BetterLogger",
+            "asset": "BetterLogger.dll"
+          }
         },
         {
-          "id": "cowboyhatvr-lobbyinfo",
-          "name": "Lobby Info",
-          "description": "A small HUD that shows lobby info like players, ping, FPS, map and more.",
-          "url": "https://thunderstore.io/package/download/CowboyHatVR/LobbyInfo/1.3.2/",
-          "sha256": "beb7e3a9f2e5af5b3b2312a328fd8bf4d93f21c7f9857348f4d3b6349be1f6e7",
-          "install": "melonloader-mod",
-          "ts": "CowboyHatVR-LobbyInfo"
-        },
-        {
-          "id": "mia7z-gorillaearmuffs",
-          "name": "Gorilla Earmuffs",
-          "description": "gorilla tag mod that tweaks voice audio curves, you can only hear people who are close to you! | original mod by gizmogoat, ported to melonl",
-          "url": "https://thunderstore.io/package/download/mia7z/GorillaEarmuffs/1.0.0/",
-          "sha256": "de61c5b965fcc3d7100c137389be035edf1c7349ce9f908094989d2521a0c3da",
-          "install": "melonloader-mod",
-          "ts": "mia7z-GorillaEarmuffs"
+          "id": "gorilla-caster",
+          "name": "Gorilla Caster",
+          "description": "Spectator camera for streaming your view to a monitor. Does not change the headset view.",
+          "url": "https://thunderstore.io/package/download/SpooderProductions/GorillaCaster/1.24.1/",
+          "sha256": "914d1db4f5cf28271ed871b20a079db417f98a8dd7abb5e73c1f372c3b673439",
+          "install": "bepinex-plugin",
+          "ts": "SpooderProductions-GorillaCaster"
         }
       ],
       "packs": [
         {
           "id": "quality-of-life",
           "name": "Quality of life",
-          "description": "Lobby info, nametags and cosmetic toggling.",
+          "description": "Mirror and a cleaner log.",
           "mods": [
-            "cowboyhatvr-lobbyinfo",
-            "estatic-minecraftnametags",
-            "lapis-cosmetictoggler"
+            "gorilla-mirror",
+            "better-logger"
           ]
         }
       ],
       "repos": [],
-      "loader": "melonloader",
-      "melonloader": {
-        "url": "https://thunderstore.io/package/download/LavaGang/MelonLoader/0.7.2/",
-        "sha256": "d04554fa5c7cf6758708a3328d2bcc39539e7199aa356d553cc0da88690fbed4"
+      "loader": "bepinex",
+      "bepinex": {
+        "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+        "sha256": "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755"
       },
       "thunderstore": {
         "community": "gorilla-tag"
